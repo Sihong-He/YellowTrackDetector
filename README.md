@@ -1,2 +1,16 @@
-# YellowTrackDetector
-YellowTrackDetector
+# 黄色赛道检测程序
+
+一个基于计算机视觉的黄色赛道检测和分割程序，使用OpenCV和Python实现。
+
+## 功能特点
+
+- 🎯 精确检测黄色赛道区域
+- 🎨 基于HSV颜色空间的鲁棒分割
+- 🖼️ 生成赛道边界和掩码图像
+- ⚙️ 可调节的颜色阈值参数
+- 💾 自动保存处理结果
+
+## 安装依赖
+
+```bash
+pip install -r requirements.txt
